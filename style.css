@@ -55,3 +55,31 @@ tr:last-child td { border-bottom: none; }
 .area-chip { background: var(--surface); border: 1px solid var(--border); border-radius: 7px; padding: 7px 14px; font-size: 0.9rem; font-weight: 500; }
 .area-chip:hover, .area-chip.on { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
 footer { background: var(--surface); border-top: 1px solid var(--border); padding: 26px 0; font-size: 0.87rem; color: var(--muted); }
+.place-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.place-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 15px 16px;
+}
+.place-name {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.place-meta {
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.place-note {
+  margin-top: 10px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
